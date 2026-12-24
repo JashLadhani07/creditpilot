@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pyjwt
+pdfplumber
+python-multipart
+reportlab
+pytest
+httpx
+chromadb
+python-dotenv
+psycopg[binary]
