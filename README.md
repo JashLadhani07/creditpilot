@@ -18,7 +18,7 @@ All borrower data is synthetic. Every figure is calculated; none is typed into t
 Open http://localhost:5173. For the assistant with Gemini, copy `backend/.env.example` to `backend/.env` and add your key.
 Never commit or submit `.env`.
 
-## Demo (3 minutes)
+## Demo
 1. **Explore with a synthetic borrower** (score 642, one overdue card, two highly used cards, one loan).
 2. The home screen is the climb: score = altitude, moves = camps. Start the next step and record the ₹4,500 overdue payment. The climber moves up.
 3. Tap the *Pay down* camp and drag the slider. Nothing is saved.
