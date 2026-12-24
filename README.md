@@ -1,3 +1,5 @@
+**Live Demo: https://credpilot-frontend.vercel.app/**
+
 # CredPilot
 
 Turns a credit report into one clear next step: what to do, what it costs, what it could gain, and whether it worked.
@@ -18,7 +20,7 @@ All borrower data is synthetic. Every figure is calculated; none is typed into t
 Open http://localhost:5173. For the assistant with Gemini, copy `backend/.env.example` to `backend/.env` and add your key.
 Never commit or submit `.env`.
 
-## Demo
+## Demo (3 minutes)
 1. **Explore with a synthetic borrower** (score 642, one overdue card, two highly used cards, one loan).
 2. The home screen is the climb: score = altitude, moves = camps. Start the next step and record the ₹4,500 overdue payment. The climber moves up.
 3. Tap the *Pay down* camp and drag the slider. Nothing is saved.
@@ -55,10 +57,3 @@ The buttons under the next-step card hold the rest: All steps, My money, Debt-fr
 ## Limits
 Not the CIBIL formula and not validated against real outcomes. Age and mix of credit are not modelled. Real-report PDF
 extraction is experimental. Payments are recorded, not executed. Reminders are in-app only.
-
-## Likely interview questions
-- **Where do the points come from?** `predictor.py`; the in-app explanation and slide 7 work one through by hand.
-- **Is it accurate?** Not yet known. Each actual score is stored beside the earlier estimate so it can be calibrated.
-- **Why ranges?** The formula is not public and reports update with a delay.
-- **Why not let the AI calculate?** Money figures must be repeatable and testable; Gemini only chooses functions and explains.
-- **Why snapshots?** History stays intact, so two dates can be compared.
